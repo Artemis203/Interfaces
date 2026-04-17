@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Interfaz animada</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#565e74",
+                        "tertiary": "#000000",
+                        "inverse-surface": "#2d3133",
+                        "surface-bright": "#f7f9fb",
+                        "secondary-container": "#6063ee",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "primary-container": "#131b2e",
+                        "primary": "#000000",
+                        "on-surface": "#191c1e",
+                        "surface-variant": "#e0e3e5",
+                        "surface-container-low": "#f2f4f6",
+                        "on-primary-container": "#7c839b",
+                        "on-tertiary-fixed": "#36003e",
+                        "on-surface-variant": "#45464d",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#d8dadc",
+                        "surface-container": "#eceef0",
+                        "secondary": "#4648d4",
+                        "error": "#ba1a1a",
+                        "on-background": "#191c1e",
+                        "background": "#f7f9fb",
+                        "surface-container-highest": "#e0e3e5",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f7f9fb",
+                        "primary-fixed": "#dae2fd",
+                        "on-tertiary-container": "#d23ee8",
+                        "tertiary-fixed-dim": "#fbabff",
+                        "outline-variant": "#c6c6cd",
+                        "on-tertiary-fixed-variant": "#7c008e",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-secondary-container": "#fffbff",
+                        "secondary-fixed-dim": "#c0c1ff",
+                        "tertiary-fixed": "#ffd6fd",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#07006c",
+                        "surface-container-high": "#e6e8ea",
+                        "tertiary-container": "#36003e",
+                        "inverse-primary": "#bec6e0",
+                        "outline": "#76777d",
+                        "secondary-fixed": "#e1e0ff",
+                        "on-secondary-fixed-variant": "#2f2ebe",
+                        "on-primary-fixed": "#131b2e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Newsreader"],
+                        "body": ["Manrope"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-focus-ring:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px #f7f9fb, 0 0 0 4px #4648d4;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<main class="min-h-screen flex items-center justify-center relative overflow-hidden">
+<!-- Atmospheric Background Layer -->
+<div class="absolute inset-0 z-0">
+<img alt="Background Atmosphere" class="w-full h-full object-cover opacity-30 blur-2xl scale-110" data-alt="abstract editorial layout with blurred columns of text and high-contrast photography in soft grey and indigo tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXERx0Ub8Qyfzj8yHQLUyIZFq2KHX4s6YpjMHDTP_0XUZX2u5OT4g9eq6c_7Ze4LUOyx9yw2L-jubcRbHWWFrz5E4AIP3xCbzO1OAHCVHd5otE2FUsgsiUBUsymtdMehzkTUl0q7aGU0yqUoEBCnA6BgBBYfayFVCnmZdg8owrIH1Jg4kh1Y7e-pDNdQVCpEsHkRJuLF0S8koc6zsTe2OMEJ9MKM92SrAAlLnZHjca0-vwlXOgeypOyOra2yGjy9BvwzHljXeNRVQJ"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-surface via-surface/90 to-transparent"></div>
+</div>
+<!-- Login Container -->
+<div class="relative z-10 w-full max-w-[480px] px-6">
+<div class="bg-surface-container-lowest shadow-[0_20px_40px_rgba(25,28,30,0.06)] rounded-xl p-8 md:p-12">
+<!-- Brand Anchor -->
+<div class="text-center mb-10">
+<h1 class="font-headline italic text-4xl tracking-tighter text-tertiary mb-2">Prueba de Interfaz animada</h1>
+<p class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant">Alejandro Rojas / Keiner Rivas</p>
+</div>
+<form class="space-y-6">
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="font-label text-[11px] uppercase tracking-widest text-on-surface-variant block ml-1" for="email">
+                            Email Address
+                        </label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-none rounded-lg px-4 py-4 font-body text-on-surface placeholder:text-outline editorial-focus-ring transition-all" id="email" name="email" placeholder="name@editorial.com" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-center ml-1">
+<label class="font-label text-[11px] uppercase tracking-widest text-on-surface-variant block" for="password">
+                                Password
+                            </label>
+<a class="font-label text-[10px] uppercase tracking-widest text-secondary hover:underline decoration-1 underline-offset-4 transition-all" href="#">
+                                Forgot?
+                            </a>
+</div>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-none rounded-lg px-4 py-4 font-body text-on-surface placeholder:text-outline editorial-focus-ring transition-all" id="password" name="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<!-- Action Button -->
+<div class="pt-4">
+<button class="w-full bg-primary text-on-primary font-label text-sm uppercase tracking-[0.15em] py-5 rounded-lg flex items-center justify-center gap-3 active:scale-95 transition-all duration-200 group relative overflow-hidden" type="submit">
+<span class="relative z-10">Enter</span>
+<span class="material-symbols-outlined text-lg relative z-10 group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+<!-- Subtle Pulse/Glow Effect -->
+<div class="absolute inset-0 bg-secondary opacity-0 group-hover:opacity-10 transition-opacity"></div>
+</button>
+</div>
+</form>
+<!-- Social/Other Logins -->
+<div class="mt-12">
+<div class="flex items-center gap-4 mb-8">
+<div class="h-px flex-1 bg-surface-variant"></div>
+<span class="font-label text-[10px] uppercase tracking-widest text-outline">or authenticate with</span>
+<div class="h-px flex-1 bg-surface-variant"></div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center py-3 bg-surface-container-high rounded-lg hover:bg-surface-variant transition-colors group">
+<span class="material-symbols-outlined text-xl text-on-surface-variant group-hover:text-primary transition-colors" data-icon="brand_family">brand_family</span>
+</button>
+<button class="flex items-center justify-center py-3 bg-surface-container-high rounded-lg hover:bg-surface-variant transition-colors group">
+<span class="material-symbols-outlined text-xl text-on-surface-variant group-hover:text-primary transition-colors" data-icon="passkey">passkey</span>
+</button>
+</div>
+</div>
+<!-- Footer  -->
+<div class="mt-12 text-center">
+<p class="font-body text-sm text-on-surface-variant">
+                        New reader? 
+                        <a class="text-secondary font-bold hover:underline decoration-1 underline-offset-4 ml-1" href="#">Request an invite</a>
+</p>
+</div>
+</div>
+<!-- Footer  -->
+<div class="mt-8 text-center">
+<p class="font-label text-[10px] uppercase tracking-widest text-outline">
+                    © 2024 The Digital Curator. Built with Editorial Intelligence.
+                </p>
+</div>
+</div>
+<!-- Decorative Elements: Glassmorphic Floating News Excerpts (Asymmetric) -->
+<div class="absolute bottom-12 right-12 hidden xl:block w-72">
+<div class="bg-surface/80 backdrop-blur-xl p-6 rounded-lg shadow-sm border-l-4 border-secondary transition-transform hover:-translate-y-2 duration-700">
+<p class="font-label text-[9px] uppercase tracking-widest text-secondary mb-3">Latest Bulletin</p>
+<h3 class="font-headline italic text-lg leading-tight text-tertiary">The architecture of silence in digital spaces.</h3>
+</div>
+</div>
+<div class="absolute top-24 left-12 hidden xl:block w-64">
+<div class="bg-surface/80 backdrop-blur-xl p-6 rounded-lg shadow-sm border-l-4 border-on-tertiary-container transition-transform hover:translate-y-2 duration-700">
+<p class="font-label text-[9px] uppercase tracking-widest text-on-tertiary-container mb-3">Games &amp; Theory</p>
+<h3 class="font-headline italic text-lg leading-tight text-tertiary">This is a Dynamic test of a web page</h3>
+</div>
+</div>
+</main>
+</body></html>
